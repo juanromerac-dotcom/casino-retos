@@ -1,8 +1,0 @@
-project_id = "casino-retos"
-
-[auth]
-enable_anonymous_sign_ins = true
-
-[functions.sala]
-verify_jwt = false
-
